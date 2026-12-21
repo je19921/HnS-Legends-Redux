@@ -95,7 +95,7 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
 | | |
 |---|---|
 | <img width="360" src="screenshots/redux/flyover.gif" /> | <img width="360" src="screenshots/redux/battle.gif" /> |
-| Flying over the map | Wild Hisuian Avalugg in the rain |
+| Flying over the map on Charizard | Charizard vs a wild Hisuian Avalugg in the rain |
 | <img width="360" src="screenshots/redux/item_wheel.gif" /> | <img width="360" src="screenshots/redux/rain.gif" /> |
 | Hold SELECT for the item wheel | Dynamic weather |
 | <img width="360" src="screenshots/redux/battle_outfit.png" /> | <img width="360" src="screenshots/redux/start_menu.png" /> |
