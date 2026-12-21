@@ -102,8 +102,8 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
 | Hold SELECT for the item wheel | Party HP on the Start menu |
 | <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/iv_stars.png" /> |
 | Rematch list in the Pokégear | IV stars on the summary screen |
-| <img width="360" src="screenshots/redux/options.png" /> | <img width="360" src="screenshots/redux/battle_hud.png" /> |
-| Instant text and autorun | Overworld battle |
+| <img width="360" src="screenshots/redux/options.png" /> | <img width="360" src="screenshots/redux/battle_outfit.png" /> |
+| Instant text and autorun | Hisuian Avalugg, Kanto outfit |
 | <img width="360" src="screenshots/redux/national_dex.png" /> | |
 | National Pokédex from the start | |
 
