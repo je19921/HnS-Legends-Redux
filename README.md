@@ -92,20 +92,18 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
 
 ## Redux screenshots
 
-<img width="480" src="screenshots/redux/trailer.gif" />
-
 | | |
 |---|---|
-| <img width="360" src="screenshots/redux/flyover.png" /> | <img width="360" src="screenshots/redux/rain.png" /> |
-| Flying over the map | Dynamic weather |
-| <img width="360" src="screenshots/redux/item_wheel.png" /> | <img width="360" src="screenshots/redux/start_menu.png" /> |
-| Hold SELECT for the item wheel | Party HP on the Start menu |
-| <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/iv_stars.png" /> |
-| Rematch list in the Pokégear | IV stars on the summary screen |
-| <img width="360" src="screenshots/redux/options.png" /> | <img width="360" src="screenshots/redux/battle_outfit.png" /> |
-| Instant text and autorun | Hisuian Avalugg, Kanto outfit |
-| <img width="360" src="screenshots/redux/national_dex.png" /> | |
-| National Pokédex from the start | |
+| <img width="360" src="screenshots/redux/flyover.gif" /> | <img width="360" src="screenshots/redux/battle.gif" /> |
+| Flying over the map | Wild Hisuian Avalugg in the rain |
+| <img width="360" src="screenshots/redux/item_wheel.gif" /> | <img width="360" src="screenshots/redux/rain.gif" /> |
+| Hold SELECT for the item wheel | Dynamic weather |
+| <img width="360" src="screenshots/redux/battle_outfit.png" /> | <img width="360" src="screenshots/redux/start_menu.png" /> |
+| Kanto outfit from the Outfit Box | Party HP on the Start menu |
+| <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/national_dex.png" /> |
+| Rematch list in the Pokégear | National Pokédex from the start |
+| <img width="360" src="screenshots/redux/iv_stars.png" /> | <img width="360" src="screenshots/redux/options.png" /> |
+| IV stars on the summary screen | Instant text and autorun |
 
 ---
 
