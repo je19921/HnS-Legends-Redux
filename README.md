@@ -92,16 +92,18 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
 
 ## Redux screenshots
 
+<img width="480" src="screenshots/redux/trailer.gif" />
+
 | | |
 |---|---|
-| <img width="360" alt="" src="" /> | <img width="360" alt="" src="" /> |
-| Caption | Caption |
-| <img width="360" alt="" src="" /> | <img width="360" alt="" src="" /> |
-| Caption | Caption |
-| <img width="360" alt="" src="" /> | <img width="360" alt="" src="" /> |
-| Caption | Caption |
-
-Redux screenshots coming soon.
+| <img width="360" src="screenshots/redux/flyover.png" /> | <img width="360" src="screenshots/redux/rain.png" /> |
+| Flying over the map | Dynamic weather |
+| <img width="360" src="screenshots/redux/item_wheel.png" /> | <img width="360" src="screenshots/redux/start_menu.png" /> |
+| Hold SELECT for the item wheel | Party HP on the Start menu |
+| <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/iv_stars.png" /> |
+| Rematch list in the Pokégear | IV stars on the summary screen |
+| <img width="360" src="screenshots/redux/options.png" /> | <img width="360" src="screenshots/redux/battle_hud.png" /> |
+| Instant text and autorun | Overworld battle |
 
 ---
 
