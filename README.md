@@ -45,6 +45,9 @@ All of that is still here. Redux adds the following on top.
 ### Gigantamax forms become Megas
 - 34 Gigantamax forms are now Mega Evolutions, with their own stats, abilities and Pokédex entries.
 - Each has its own Mega Stone, found in place of unused items.
+- Mega Evolution has a new effect, and a Mega's attacks take on the Pokémon's own colours. Mega Charizard X
+  breathes blue fire.
+- Pokémon sizes on the map follow their official heights, up to double size.
 
 ### Dynamic weather
 Ported from Perfect Emerald and redone for Johto and Kanto.
@@ -68,6 +71,8 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
 Ported from HnS Expansion Plus.
 - **Quest journal** on the Start menu. It follows the story through all 16 badges and lists every side quest,
   with where to go next.
+- **Quest markers.** Press L on a quest and a red "!" shows its next step on the Pokégear map, the Town Map and
+  the Fly map.
 - **17 side quests** across Johto and Kanto, including The TcloneR, Rocket Infiltrators, Red's Path, Alpha Hunter
   and Hyper Training. Rocket teams use the expanded roster.
 - **Shiny Genome.** Turns any Pokémon shiny. Sold at the Celadon Dept. Store for 500,000.
@@ -81,6 +86,10 @@ Ported from HnS Expansion Plus.
 - **Bag sorting.** Sort a pocket by name, type or amount.
 - **Pokédex area page.** Shows when a Pokémon appears (morning, day, evening, night) and the usual weather
   where it lives.
+
+### Photo mode
+- Press L+R while walking around or during a fight. The menus go away and everything freezes, even in the middle
+  of an attack. A, B, Start, Select, L or R brings the game back.
 
 ### Pokémon and the world
 - **Day and night encounters.** Routes and caves that used the same table all day now have separate morning,
@@ -106,8 +115,8 @@ Ported from HnS Expansion Plus.
 
 | | |
 |---|---|
-| <img width="360" src="screenshots/redux/flyover.gif" /> | <img width="360" src="screenshots/redux/battle.gif" /> |
-| Flying over the map on Charizard | Charizard vs a wild Hisuian Avalugg in the rain |
+| <img width="360" src="screenshots/redux/flyover.gif" /> | <img width="360" src="screenshots/redux/mega_evolution.gif" /> |
+| Flying over the map on Charizard | Charizard Mega Evolves against a wild Venusaur |
 | <img width="360" src="screenshots/redux/item_wheel.gif" /> | <img width="360" src="screenshots/redux/rain.gif" /> |
 | Hold SELECT for the item wheel | Rain with puddles |
 | <img width="360" src="screenshots/redux/battle_outfit.png" /> | <img width="360" src="screenshots/redux/start_menu.png" /> |
@@ -118,6 +127,8 @@ Ported from HnS Expansion Plus.
 | IV stars on the summary screen | Instant text and autorun |
 | <img width="360" src="screenshots/redux/quest_journal.png" /> | <img width="360" src="screenshots/redux/riding.png" /> |
 | Quest journal | Riding Charizard |
+| <img width="360" src="screenshots/redux/quest_map.png" /> | <img width="360" src="screenshots/redux/photo_mode.png" /> |
+| Quest marker on the map | Photo mode, in the middle of an attack |
 | <img width="360" src="screenshots/redux/bag.png" /> | |
 | New bag | |
 
