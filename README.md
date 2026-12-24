@@ -61,12 +61,24 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
   let go to use it. A quick tap reuses the last one.
 - **Outfit Box.** A key item that switches the player's outfit (Ruby/Sapphire, Kanto, and several trainer classes).
 
+- **Riding Pokémon.** Get the Ride Capsule from Samson Oak in Viridian City, then ride a Pokémon from your party.
+  L and R switch mounts. Kanto badges unlock jumping up ledges (2), riding on water (4) and flying (8).
+
+### Quest journal and side quests
+Ported from HnS Expansion Plus.
+- **Quest journal** on the Start menu. It follows the story through all 16 badges and lists every side quest,
+  with where to go next.
+- **17 side quests** across Johto and Kanto, including The TcloneR, Rocket Infiltrators, Red's Path, Alpha Hunter
+  and Hyper Training. Rocket teams use the expanded roster.
+- **Shiny Genome.** Turns any Pokémon shiny. Sold at the Celadon Dept. Store for 500,000.
+
 ### Menus
+- **New Start menu, party screen and bag**, also from HnS Expansion Plus.
 - **Party on the Start menu.** Opening the Start menu shows your party's icons, HP bars and status.
 - **Instant text.** A new INSTANT setting for text speed.
 - **IV stars.** On the summary's stats page, Select switches the numbers to a 0–3 star rating per stat.
   A perfect IV shows gold stars.
-- **Bag sorting on Select.** Each press sorts the pocket by name, type or amount. Item swapping moved to R.
+- **Bag sorting.** Sort a pocket by name, type or amount.
 - **Pokédex area page.** Shows when a Pokémon appears (morning, day, evening, night) and the usual weather
   where it lives.
 
@@ -99,11 +111,15 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
 | <img width="360" src="screenshots/redux/item_wheel.gif" /> | <img width="360" src="screenshots/redux/rain.gif" /> |
 | Hold SELECT for the item wheel | Rain with puddles |
 | <img width="360" src="screenshots/redux/battle_outfit.png" /> | <img width="360" src="screenshots/redux/start_menu.png" /> |
-| Kanto outfit from the Outfit Box | Party HP on the Start menu |
+| Kanto outfit from the Outfit Box | New Start menu with party HP |
 | <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/national_dex.png" /> |
 | Rematch list in the Pokégear | National Pokédex from the start |
 | <img width="360" src="screenshots/redux/iv_stars.png" /> | <img width="360" src="screenshots/redux/options.png" /> |
 | IV stars on the summary screen | Instant text and autorun |
+| <img width="360" src="screenshots/redux/quest_journal.png" /> | <img width="360" src="screenshots/redux/riding.png" /> |
+| Quest journal | Riding Charizard |
+| <img width="360" src="screenshots/redux/bag.png" /> | |
+| New bag | |
 
 ---
 
@@ -127,6 +143,10 @@ Open an issue with what happened and where, a screenshot if you have one, and yo
 - **pokeemerald-expansion** by RHH and its contributors, and the **pret** decompilation team. New species
   graphics, cries and data come from the expansion.
 - **Perfect Emerald** by **Kurrokin**: the dynamic weather system and the Outfit Box.
+- **HnS Expansion Plus** by **Marcogn**: quest journal, side quests, Pokémon riding, and the versions of the menus used here.
+- **Soulgold** by **Eemeliri**: bag screen and Shiny Genome. **Mont**: Sword/Shield style party screen.
+  **pollythadon**: Start menu strip. **PokemonSanFran**: quest book screen.
+- **silversisama** and **pokabbie**: original riding system. **Aio Silver** and **Lucky Capybara**: riding work.
 - **SageDeoxys** and **Lasse00**: sprites used for the Gigantamax-to-Mega forms.
 - Everyone credited by HnS Legends and Heart & Soul: PMD Sprite Collab, Pokémon Quetzal (Tenma), Modern Emerald
   (resetes12) and the artists listed in those projects.
