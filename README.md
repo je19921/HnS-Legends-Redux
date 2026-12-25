@@ -47,7 +47,16 @@ All of that is still here. Redux adds the following on top.
 - Each has its own Mega Stone, found in place of unused items.
 - Mega Evolution has a new effect, and a Mega's attacks take on the Pokémon's own colours. Mega Charizard X
   breathes blue fire.
-- Pokémon sizes on the map follow their official heights, up to double size.
+- Tiny Pokémon such as Caterpie and Weedle are smaller on the map.
+
+### Battle screen
+- Name boxes, HP bars and move buttons in the style of the Gen 4 games. Fights still happen on the map.
+- Each Pokémon's types hang under its box, next to its stat changes and conditions, such as Atk+1 or Seed.
+- Weather and terrain show at the top, with the turns left when they run out.
+- Arrows on the move buttons show what is super effective or not very effective.
+- The Mega ribbon only appears when your Pokémon can Mega Evolve right now.
+- Press B for the selected move's description, class, power and accuracy.
+- The Bag, switch and learn-move windows in fights use the same colours.
 
 ### Dynamic weather
 Ported from Perfect Emerald and redone for Johto and Kanto.
@@ -121,6 +130,8 @@ Ported from HnS Expansion Plus.
 | Hold SELECT for the item wheel | Rain with puddles |
 | <img width="360" src="screenshots/redux/battle_outfit.png" /> | <img width="360" src="screenshots/redux/start_menu.png" /> |
 | Kanto outfit from the Outfit Box | New Start menu with party HP |
+| <img width="360" src="screenshots/redux/battle_screen.png" /> | <img width="360" src="screenshots/redux/battle_move_info.png" /> |
+| The new battle screen in a Trainer fight | Move info |
 | <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/national_dex.png" /> |
 | Rematch list in the Pokégear | National Pokédex from the start |
 | <img width="360" src="screenshots/redux/iv_stars.png" /> | <img width="360" src="screenshots/redux/options.png" /> |
