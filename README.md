@@ -56,7 +56,10 @@ All of that is still here. Redux adds the following on top.
 - Arrows on the move buttons show what is super effective or not very effective.
 - The Mega ribbon only appears when your Pokémon can Mega Evolve right now.
 - Press B for the selected move's description, class, power and accuracy.
-- The Bag, switch and learn-move windows in fights use the same colours.
+- The foe's HP bar shows how much the selected move will take off (fights on the map only).
+- Select a Ball to see your chance of catching the Pokémon.
+- A Trainer's team shows as a row of small Balls, and Shiny and Alpha Pokémon are marked in their name box.
+- Double battles, the Bag, switching, level-ups and learning moves all use the same style.
 
 ### Dynamic weather
 Ported from Perfect Emerald and redone for Johto and Kanto.
@@ -132,6 +135,10 @@ Ported from HnS Expansion Plus.
 | Kanto outfit from the Outfit Box | New Start menu with party HP |
 | <img width="360" src="screenshots/redux/battle_screen.png" /> | <img width="360" src="screenshots/redux/battle_move_info.png" /> |
 | The new battle screen in a Trainer fight | Move info |
+| <img width="360" src="screenshots/redux/battle_damage.png" /> | <img width="360" src="screenshots/redux/battle_catch.png" /> |
+| Damage preview on the foe's HP bar | Catch chance with a Ball selected |
+| <img width="360" src="screenshots/redux/battle_team.png" /> | <img width="360" src="screenshots/redux/battle_double.png" /> |
+| The Trainer's team under the HP bar | Choosing a target in a double battle |
 | <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/national_dex.png" /> |
 | Rematch list in the Pokégear | National Pokédex from the start |
 | <img width="360" src="screenshots/redux/iv_stars.png" /> | <img width="360" src="screenshots/redux/options.png" /> |
