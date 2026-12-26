@@ -74,19 +74,25 @@ Ported from Perfect Emerald and redone for Johto and Kanto.
   The camera leads ahead of you, and each route's name pops up as you pass it.
 - **Select wheel.** Register up to four items. Hold Select to open the wheel, choose with the D-pad and
   let go to use it. A quick tap reuses the last one.
-- **Outfit Box.** A key item that switches the player's outfit (Ruby/Sapphire, Kanto, and several trainer classes).
-
+- **Outfit Box.** A key item with 62 looks for the player: past heroes, Gym Leaders, Team Rocket and trainer classes.
+  Left and Right change clothes on the spot.
 - **Riding Pokémon.** Get the Ride Capsule from Samson Oak in Viridian City, then ride a Pokémon from your party.
   L and R switch mounts. Kanto badges unlock jumping up ledges (2), riding on water (4) and flying (8).
 
 ### Quest journal and side quests
-Ported from HnS Expansion Plus.
+The journal and 17 of the side quests are ported from HnS Expansion Plus. The other five are new in Redux.
 - **Quest journal** on the Start menu. It follows the story through all 16 badges and lists every side quest,
   with where to go next.
 - **Quest markers.** Press L on a quest and a red "!" shows its next step on the Pokégear map, the Town Map and
   the Fly map.
 - **17 side quests** across Johto and Kanto, including The TcloneR, Rocket Infiltrators, Red's Path, Alpha Hunter
   and Hyper Training. Rocket teams use the expanded roster.
+- **Five new side quests** with Mega Stones as prizes. A red "!" marks who to talk to.
+  - *The Dragon's Oath*: the Elder in the Dragon's Den, after beating Clair.
+  - *Rocket's Last Shipment*: a worker in Goldenrod City, after the Radio Tower.
+  - *Elm's Lost Research*: Professor Elm, with all eight Johto badges.
+  - *The Light That Went Out*: a sailor in the Olivine Lighthouse.
+  - *The Sleeper on Route 11*: a Fisherman on Route 11, after the Snorlax in Vermilion City.
 - **Shiny Genome.** Turns any Pokémon shiny. Sold at the Celadon Dept. Store for 500,000.
 
 ### Menus
@@ -147,8 +153,12 @@ Ported from HnS Expansion Plus.
 | Quest journal | Riding Charizard |
 | <img width="360" src="screenshots/redux/quest_map.png" /> | <img width="360" src="screenshots/redux/photo_mode.png" /> |
 | Quest marker on the map | Photo mode, in the middle of an attack |
-| <img width="360" src="screenshots/redux/bag.png" /> | |
-| New bag | |
+| <img width="360" src="screenshots/redux/bag.png" /> | <img width="360" src="screenshots/redux/outfit_chooser.png" /> |
+| New bag | The Outfit Box |
+| <img width="360" src="screenshots/redux/quest_dragons_oath.png" /> | <img width="360" src="screenshots/redux/quest_lighthouse.png" /> |
+| The Dragon's Oath | The Light That Went Out |
+| <img width="360" src="screenshots/redux/quest_snorlax.png" /> | |
+| The Sleeper on Route 11 | |
 
 ---
 
@@ -172,7 +182,7 @@ Open an issue with what happened and where, a screenshot if you have one, and yo
 - **pokeemerald-expansion** by RHH and its contributors, and the **pret** decompilation team. New species
   graphics, cries and data come from the expansion.
 - **Perfect Emerald** by **Kurrokin**: the dynamic weather system and the Outfit Box.
-- **HnS Expansion Plus** by **Marcogn**: quest journal, side quests, Pokémon riding, and the versions of the menus used here.
+- **HnS Expansion Plus** by **Marcogn**: quest journal, 17 of the side quests, Pokémon riding, and the versions of the menus used here.
 - **Soulgold** by **Eemeliri**: bag screen and Shiny Genome. **Mont**: Sword/Shield style party screen.
   **pollythadon**: Start menu strip. **PokemonSanFran**: quest book screen.
 - **silversisama** and **pokabbie**: original riding system. **Aio Silver** and **Lucky Capybara**: riding work.
