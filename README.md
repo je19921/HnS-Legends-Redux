@@ -98,7 +98,10 @@ The journal and 17 of the side quests are ported from HnS Expansion Plus. The ot
 ### Menus
 - **New Start menu, party screen and bag**, also from HnS Expansion Plus.
 - **Party on the Start menu.** Opening the Start menu shows your party's icons, HP bars and status.
-- **Instant text.** A new INSTANT setting for text speed.
+- **One look for all menus.** The Pokégear, shops, bag, PC boxes, Pokédex, summary, options and quest journal share
+  the light grey and white style of the battle screen.
+- **Normal lettering.** Names, moves, items and menu words are no longer written in all capitals.
+- **Instant text.** A new Instant setting for text speed.
 - **IV stars.** On the summary's stats page, Select switches the numbers to a 0–3 star rating per stat.
   A perfect IV shows gold stars.
 - **Bag sorting.** Sort a pocket by name, type or amount.
@@ -146,7 +149,7 @@ The journal and 17 of the side quests are ported from HnS Expansion Plus. The ot
 | <img width="360" src="screenshots/redux/battle_team.png" /> | <img width="360" src="screenshots/redux/battle_double.png" /> |
 | The Trainer's team under the HP bar | Choosing a target in a double battle |
 | <img width="360" src="screenshots/redux/pokegear_rematch.png" /> | <img width="360" src="screenshots/redux/national_dex.png" /> |
-| Rematch list in the Pokégear | National Pokédex from the start |
+| Rematches in the Pokégear | National Pokédex from the start |
 | <img width="360" src="screenshots/redux/iv_stars.png" /> | <img width="360" src="screenshots/redux/options.png" /> |
 | IV stars on the summary screen | Instant text and autorun |
 | <img width="360" src="screenshots/redux/quest_journal.png" /> | <img width="360" src="screenshots/redux/riding.png" /> |
@@ -157,8 +160,10 @@ The journal and 17 of the side quests are ported from HnS Expansion Plus. The ot
 | New bag | The Outfit Box |
 | <img width="360" src="screenshots/redux/quest_dragons_oath.png" /> | <img width="360" src="screenshots/redux/quest_lighthouse.png" /> |
 | The Dragon's Oath | The Light That Went Out |
-| <img width="360" src="screenshots/redux/quest_snorlax.png" /> | |
-| The Sleeper on Route 11 | |
+| <img width="360" src="screenshots/redux/quest_snorlax.png" /> | <img width="360" src="screenshots/redux/pc_box.png" /> |
+| The Sleeper on Route 11 | PC boxes |
+| <img width="360" src="screenshots/redux/pokedex_entry.png" /> | |
+| Pokédex entry | |
 
 ---
 
